@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>صدقة جارية</title>
+<style>
+body{
+  font-family: Arial;
+  background:#f7f5ef;
+  text-align:center;
+  padding:20px;
+  color:#333;
+}
+.card{
+  background:white;
+  padding:20px;
+  margin:15px auto;
+  border-radius:15px;
+  max-width:500px;
+}
+h1{
+  color:#2d6a4f;
+}
+button{
+  background:#2d6a4f;
+  color:white;
+  border:0;
+  padding:10px 20px;
+  border-radius:10px;
+  margin:5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>🌿 صدقة جارية</h1>
+<p>
+اللهم اجعل هذه الصفحة صدقة جارية لي ولوالدي ولجميع المسلمين 🤍
+</p>
+</div>
+
+<div class="card">
+<h2>📖 القرآن الكريم</h2>
+<p>اقرأ القرآن الكريم واذكر الله</p>
+<a href="https://quran.com/ar">فتح القرآن</a>
+</div>
+
+<div class="card">
+<h2>🤲 أذكار</h2>
+<p>سبحان الله • الحمد لله • الله أكبر</p>
+</div>
+
+<div class="card">
+<h2>📿 سبحة</h2>
+<p id="count">0</p>
+<button onclick="tasbeeh()">سبحان الله</button>
+</div>
+
+<script>
+let count=0;
+function tasbeeh(){
+count++;
+document.getElementById("count").innerHTML=count;
+}
+</script>
+
+</body>
+</html>
